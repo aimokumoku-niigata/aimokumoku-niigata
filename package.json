@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "wrangler pages dev . --port 8788"
+    "dev": "wrangler pages dev public --port 8788"
   },
   "keywords": [],
   "author": "",

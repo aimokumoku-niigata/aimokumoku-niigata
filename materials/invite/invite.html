@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>AIもくもく会 新潟 — 勉強会を一緒にやる人を探しています</title>
+<style>
+:root {
+  --bg: #FAF7F2;
+  --text: #2B2B2B;
+  --sub: #6B6B6B;
+  --faint: #A39D94;
+  --rule: #E5DED3;
+  --accent: #C64F7B;
+}
+
+@page {
+  size: 1920px 1080px;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+}
+
+body {
+  font-family: "Noto Sans JP", sans-serif;
+  color: var(--text);
+  word-break: auto-phrase;
+  text-wrap: pretty;
+  counter-reset: page;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.page {
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  padding: 100px 160px 110px;
+  overflow: hidden;
+  background: var(--bg);
+  break-after: page;
+  counter-increment: page;
+  display: flex;
+  flex-direction: column;
+}
+
+.page:last-child {
+  break-after: auto;
+}
+
+.head {
+  display: flex;
+  align-items: baseline;
+  gap: 32px;
+  margin: 0 0 20px;
+}
+
+.num {
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+}
+
+.head h2 {
+  margin: 0;
+  font-size: 60px;
+  font-weight: 900;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+}
+
+.bar {
+  width: 72px;
+  height: 5px;
+  margin: 0 0 52px;
+  background: var(--accent);
+}
+
+.body {
+  font-size: 38px;
+  line-height: 1.75;
+  font-weight: 400;
+}
+
+.body p {
+  margin: 0 0 32px;
+}
+
+.body p,
+.body li,
+.ln {
+  text-wrap: balance;
+}
+
+.ln {
+  display: block;
+}
+
+.nw {
+  white-space: nowrap;
+}
+
+.body p:last-child,
+.body ul:last-child {
+  margin-bottom: 0;
+}
+
+strong {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.body ul {
+  list-style: none;
+  margin: 0 0 32px;
+  padding: 0;
+}
+
+.body li {
+  position: relative;
+  padding-left: 48px;
+  margin-bottom: 12px;
+}
+
+.body li::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 0.86em;
+  width: 22px;
+  height: 3px;
+  background: var(--accent);
+}
+
+.body li ul {
+  margin: 4px 0 0;
+}
+
+.body li li {
+  font-size: 32px;
+  color: var(--sub);
+  margin-bottom: 0;
+}
+
+.body li li::before {
+  width: 14px;
+  height: 2px;
+  background: var(--faint);
+}
+
+.body .sub {
+  font-size: 48px;
+  line-height: 1.5;
+  margin-bottom: 28px;
+}
+
+.body .lead {
+  font-size: 48px;
+  line-height: 1.5;
+  margin-bottom: 28px;
+}
+
+.foot {
+  position: absolute;
+  left: 160px;
+  right: 160px;
+  bottom: 52px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 22px;
+  letter-spacing: 0.04em;
+  color: var(--faint);
+}
+
+.foot .pn::before {
+  content: counter(page, decimal-leading-zero);
+}
+
+.cover {
+  justify-content: center;
+  padding-left: 200px;
+}
+
+.cover .kicker {
+  margin: 0 0 36px;
+  font-size: 44px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.cover .bar {
+  width: 96px;
+  height: 6px;
+  margin: 0 0 44px;
+}
+
+.cover h1 {
+  margin: 0;
+  font-size: 112px;
+  font-weight: 900;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+}
+
+.intro {
+  justify-content: center;
+}
+
+.intro .body {
+  font-size: 52px;
+  line-height: 1.8;
+  font-weight: 500;
+}
+
+.intro .body p {
+  margin-bottom: 56px;
+}
+
+.page[data-num]::before {
+  content: attr(data-num);
+  position: absolute;
+  top: 24px;
+  right: 140px;
+  font-size: 200px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: #F4E6E6;
+}
+
+.head,
+.bar,
+.body,
+.cover .kicker,
+.cover h1 {
+  position: relative;
+  z-index: 1;
+}
+
+.cover::after {
+  content: "";
+  position: absolute;
+  top: 160px;
+  right: -320px;
+  width: 760px;
+  height: 760px;
+  border-radius: 50%;
+  background: #F4E6E6;
+}
+
+.body ul.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.body ul.cards > li {
+  margin: 0;
+  padding: 30px 36px;
+  background: #FFFFFF;
+  border-top: 3px solid var(--accent);
+  border-radius: 0 0 16px 16px;
+  font-size: 32px;
+  line-height: 1.6;
+}
+
+.body ul.cards > li::before {
+  display: none;
+}
+
+.body ul.cards li li {
+  font-size: 27px;
+  padding-left: 28px;
+}
+
+.body ul.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 40px;
+  counter-reset: step;
+}
+
+.body ul.steps > li {
+  margin: 0;
+  padding: 26px 36px 32px;
+  background: #FFFFFF;
+  border-top: 3px solid var(--accent);
+  border-radius: 0 0 16px 16px;
+  counter-increment: step;
+  font-size: 34px;
+  line-height: 1.6;
+}
+
+.body ul.steps > li::before {
+  content: counter(step, decimal-leading-zero);
+  position: static;
+  display: block;
+  width: auto;
+  height: auto;
+  margin-bottom: 10px;
+  background: none;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+}
+
+.body ul.steps li ul {
+  margin-top: 14px;
+}
+
+.body ul.steps li li {
+  font-size: 28px;
+  padding-left: 28px;
+}
+.body .link a {
+  font-weight: 700;
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 8px;
+}
+</style>
+</head>
+<body>
+
+<section class="page cover">
+  <div class="bar"></div>
+  <p class="kicker">AIもくもく会 新潟</p>
+  <h1>勉強会を一緒にやる人を探しています</h1>
+</section>
+
+<section class="page intro">
+  <div class="body">
+    <p><span class="ln">新潟市で毎月やっている<span class="nw">「AIもくもく会」</span>という勉強会があります。</span><span class="ln">会がうまく回る仕組みはすべて揃っていますが、自走するまでの初期の集客だけがうまくいっていません。</span></p>
+    <p>毎月参加しながら、ここを一緒にやってくれるやる気のある人を探しています！</p>
+  </div>
+  <footer class="foot"><span>AIもくもく会 新潟</span><span class="pn"></span></footer>
+</section>
+
+<section class="page" data-num="01">
+  <header class="head"><span class="num">01</span><h2>どんな会か</h2></header>
+  <div class="bar"></div>
+  <div class="body">
+    <p>AIをテーマにした、もくもく会形式の勉強会です。無料・非営利で、2026年9月で7回目になります。</p>
+    <ul>
+      <li>参加者が各自やることを持ち寄るもくもく会のスタイル</li>
+      <li>誰が出来る出来ないではなく、運営も参加者も全員対等・互いから学び合う会です</li>
+    </ul>
+    <p><span class="ln">普通のもくもく会と違うのは、<strong>スクリーンに映して作業の過程を共有する</strong>ところです。</span><span class="ln">どういうことをやっている人かが分かるので、その後の交流がスムーズになる効果もあります。</span></p>
+  </div>
+  <footer class="foot"><span>AIもくもく会 新潟</span><span class="pn"></span></footer>
+</section>
+
+<section class="page" data-num="02">
+  <header class="head"><span class="num">02</span><h2>なぜこの形式か</h2></header>
+  <div class="bar"></div>
+  <div class="body">
+    <p><span class="ln">勉強会には「すごい人の発表を聞いて、自分も何かやった気になる」という落とし穴があります。</span><span class="ln">学びがあったと満足して帰って、家では何もしない。<span class="nw">教える・教えられる</span>という非対称な形式だと、どうしても起きがちです。</span></p>
+    <p><span class="ln">また、毎月の発表形式だと準備や段取りに相当エネルギーを使うこととなり、</span><span class="ln">継続性に難があります。（ときどき単発で行うことは否定しません）</span></p>
+    <p>そうならない形として、もくもく会を選びました。大事にしているのは2つです。</p>
+  </div>
+  <footer class="foot"><span>AIもくもく会 新潟</span><span class="pn"></span></footer>
+</section>
+
+<section class="page" data-num="02">
+  <header class="head cont"><span class="num">02</span><h2>なぜこの形式か</h2></header>
+  <div class="bar"></div>
+  <div class="body">
+    <p class="sub"><strong>エンジニアと非エンジニアの学び合い</strong></p>
+    <p><span class="ln">非エンジニアの方は、AIを通じて自分で問題解決できる時代になりました。</span><span class="ln">「自分にはムリだろうな」と思っていたことが解決できてしまう。</span><span class="ln">一方エンジニアは、問題解決の手前の<strong>問題発見</strong>に目を向ける時代になっています。</span><span class="ln">だからエンジニアだけの会にはせず、connpass のようなエンジニア向けの募集サイトもあえて使わずにやっています。</span></p>
+  </div>
+  <footer class="foot"><span>AIもくもく会 新潟</span><span class="pn"></span></footer>
+</section>
+
+<section class="page" data-num="02">
+  <header class="head cont"><span class="num">02</span><h2>なぜこの形式か</h2></header>
+  <div class="bar"></div>
+  <div class="body">
+    <p class="sub"><strong>過程の共有</strong></p>
+    <p><span class="ln">発表に慣れた人ほど、完成した後の結果を共有しがちです。</span><span class="ln">でも実際に価値があるのは、どこで詰まって、どう解決したかのほうです。</span><span class="ln">見せ合うと「それならこっち使ってみたら？」といったやりとりが自然に起きます。</span><span class="ln">参加者が増えるほど、<strong>掛け算で価値が高まります。</strong></span></p>
+  </div>
+  <footer class="foot"><span>AIもくもく会 新潟</span><span class="pn"></span></footer>
+</section>
+
+<section class="page" data-num="03">
+  <header class="head"><span class="num">03</span><h2>今どうやっているか</h2></header>
+  <div class="bar"></div>
+  <div class="body">
+    <ul class="cards">
+      <li>毎月開催（第1or2日曜の午後）、新潟駅の近辺の貸し会議室を実費負担で借り続けています
+        <ul>
+          <li>人が増えれば会場提供者の相談もできるはず...</li>
+        </ul>
+      </li>
+      <li>当日の設営・進行はこちらでやっています</li>
+      <li>準備不要のため、定例の運営ミーティングはありません</li>
+      <li>告知は Peatix と X / Facebook / note 、ただしあまり効果なし...</li>
+      <li>職業・立場はバラバラです。事務・経理方面の問題解決をされる方、教育方面のツールを作っている方など</li>
+      <li>参加してくれた方は、ほぼ全員が2回以上のリピーターです（つまり満足度は悪くない）</li>
+    </ul>
+  </div>
+  <footer class="foot"><span>AIもくもく会 新潟</span><span class="pn"></span></footer>
+</section>
+
+<section class="page" data-num="04">
+  <header class="head"><span class="num">04</span><h2>うまくいっていないこと</h2></header>
+  <div class="bar"></div>
+  <div class="body">
+    <ul>
+      <li><strong>新規の参加者があまり増えていません</strong></li>
+      <li>会の存在を知っている人がまだ少なく、発起人が新潟出身ではないため、知り合い経由では限界があります</li>
+      <li>いくら準備不要とはいえ、会場押さえて<span class="nw">イベントページ立てて、を</span>毎月やるので精一杯で、告知まで手が回らない</li>
+    </ul>
+  </div>
+  <footer class="foot"><span>AIもくもく会 新潟</span><span class="pn"></span></footer>
+</section>
+
+<section class="page" data-num="05">
+  <header class="head"><span class="num">05</span><h2>お願いしたいこと</h2></header>
+  <div class="bar"></div>
+  <div class="body">
+    <p class="lead"><strong>毎月参加しながら、自分の会だと思って一緒にやってほしいです。</strong></p>
+    <ul class="steps">
+      <li>まずは毎回普通に参加してもらい、会の良さを知ってもらう
+        <ul>
+          <li>無料で非営利、やることはカフェで1人で作業するのとそう大差なく、負担はないはず</li>
+        </ul>
+      </li>
+      <li>気に入ってもらえたら、知り合いも呼んでもらう</li>
+      <li>できる範囲で告知も一緒にやってもらう</li>
+    </ul>
+    <p><span class="ln">この会は、SNSで広く拡散するより、<strong>人のつながりで広がっていくタイプ</strong>だと思っています。</span><span class="ln">なので、知り合いが知り合いを呼ぶ形が一番効くと思います。</span></p>
+  </div>
+  <footer class="foot"><span>AIもくもく会 新潟</span><span class="pn"></span></footer>
+</section>
+
+<section class="page" data-num="06">
+  <header class="head"><span class="num">06</span><h2>最後に</h2></header>
+  <div class="bar"></div>
+  <div class="body">
+    <p>やること自体が目的だったりしますが、強いて目的・目標を挙げるとすればこちらです。</p>
+    <ul>
+      <li>誰かが一方的に喋って聞くだけの会ではなく、みんな対等でみんな得する勉強会をもっと当たり前にしていきたい</li>
+      <li>この形式の勉強会を、会場提供の担当者で持ち回り開催できる<strong>文化にまで落とし込みたい</strong>
+        <ul>
+          <li>つまり主催という概念を消したい</li>
+        </ul>
+      </li>
+      <li>新潟市だけでなく、長岡、上越あたりでも定期的にできると良い</li>
+    </ul>
+  </div>
+  <footer class="foot"><span>AIもくもく会 新潟</span><span class="pn"></span></footer>
+</section>
+
+<section class="page" data-num="06">
+  <header class="head cont"><span class="num">06</span><h2>最後に</h2></header>
+  <div class="bar"></div>
+  <div class="body">
+    <p><span class="ln">AIをテーマにしつつ、過程の共有や、エンジニアと非エンジニアの交流ができると</span><span class="ln">すごくお互いのためになって良いと思いますし、結果的に新潟のためにもなると思います。</span></p>
+    <p>ぜひとも一度、参加者として来てみてください！一緒にやりましょう！</p>
+    <p class="link"><a href="https://aimokumoku.peatix.com/">https://aimokumoku.peatix.com/</a></p>
+  </div>
+  <footer class="foot"><span>AIもくもく会 新潟</span><span class="pn"></span></footer>
+</section>
+
+</body>
+</html>

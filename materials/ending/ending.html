@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>AIもくもく会 新潟 — エンディング</title>
+<style>
+:root {
+  --bg: #FAF7F2;
+  --text: #2B2B2B;
+  --sub: #6B6B6B;
+  --faint: #A39D94;
+  --rule: #E5DED3;
+  --accent: #C64F7B;
+}
+
+@page {
+  size: 1920px 1080px;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+}
+
+body {
+  font-family: "Noto Sans JP", sans-serif;
+  color: var(--text);
+  word-break: auto-phrase;
+  text-wrap: pretty;
+  counter-reset: page;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.page {
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  padding: 100px 160px 110px;
+  overflow: hidden;
+  background: var(--bg);
+  break-after: page;
+  counter-increment: page;
+  display: flex;
+  flex-direction: column;
+}
+
+.page:last-child {
+  break-after: auto;
+}
+
+.head {
+  display: flex;
+  align-items: baseline;
+  gap: 32px;
+  margin: 0 0 20px;
+  padding-right: 320px;
+}
+
+.num {
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+}
+
+.head h2 {
+  margin: 0;
+  font-size: 60px;
+  font-weight: 900;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+}
+
+.bar {
+  width: 72px;
+  height: 5px;
+  margin: 0 0 52px;
+  background: var(--accent);
+}
+
+.body {
+  font-size: 38px;
+  line-height: 1.75;
+  font-weight: 400;
+}
+
+.body p {
+  margin: 0 0 32px;
+}
+
+.body p,
+.body li,
+.ln {
+  text-wrap: balance;
+}
+
+.ln {
+  display: block;
+}
+
+.nw {
+  white-space: nowrap;
+}
+
+.body p:last-child,
+.body ul:last-child {
+  margin-bottom: 0;
+}
+
+strong {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.body ul {
+  list-style: none;
+  margin: 0 0 32px;
+  padding: 0;
+}
+
+.body li {
+  position: relative;
+  padding-left: 48px;
+  margin-bottom: 12px;
+}
+
+.body li::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 0.86em;
+  width: 22px;
+  height: 3px;
+  background: var(--accent);
+}
+
+.body li ul {
+  margin: 4px 0 0;
+}
+
+.body li li {
+  font-size: 32px;
+  color: var(--sub);
+  margin-bottom: 0;
+}
+
+.body li li::before {
+  width: 14px;
+  height: 2px;
+  background: var(--faint);
+}
+
+.body .sub {
+  font-size: 48px;
+  line-height: 1.5;
+  margin-bottom: 28px;
+}
+
+.body .lead {
+  font-size: 48px;
+  line-height: 1.5;
+  margin-bottom: 28px;
+}
+
+.foot {
+  position: absolute;
+  left: 160px;
+  right: 160px;
+  bottom: 52px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 22px;
+  letter-spacing: 0.04em;
+  color: var(--faint);
+}
+
+.foot .pn::before {
+  content: counter(page, decimal-leading-zero);
+}
+
+.cover {
+  justify-content: center;
+  padding-left: 200px;
+}
+
+.cover .kicker {
+  margin: 0 0 36px;
+  font-size: 44px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.cover .bar {
+  width: 96px;
+  height: 6px;
+  margin: 0 0 44px;
+}
+
+.cover h1 {
+  margin: 0;
+  font-size: 112px;
+  font-weight: 900;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+}
+
+.intro {
+  justify-content: center;
+}
+
+.intro .body {
+  font-size: 52px;
+  line-height: 1.8;
+  font-weight: 500;
+}
+
+.intro .body p {
+  margin-bottom: 56px;
+}
+
+.page[data-num]::before {
+  content: attr(data-num);
+  position: absolute;
+  top: 24px;
+  right: 140px;
+  font-size: 200px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: #F4E6E6;
+}
+
+.head,
+.bar,
+.body,
+.cover .kicker,
+.cover h1 {
+  position: relative;
+  z-index: 1;
+}
+
+.cover::after {
+  content: "";
+  position: absolute;
+  top: 160px;
+  right: -320px;
+  width: 760px;
+  height: 760px;
+  border-radius: 50%;
+  background: #F4E6E6;
+}
+
+.body ul.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.body ul.cards > li {
+  margin: 0;
+  padding: 30px 36px;
+  background: #FFFFFF;
+  border-top: 3px solid var(--accent);
+  border-radius: 0 0 16px 16px;
+  font-size: 32px;
+  line-height: 1.6;
+}
+
+.body ul.cards > li::before {
+  display: none;
+}
+
+.body ul.cards li li {
+  font-size: 27px;
+  padding-left: 28px;
+}
+
+.body ul.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 40px;
+  counter-reset: step;
+}
+
+.body ul.steps > li {
+  margin: 0;
+  padding: 26px 36px 32px;
+  background: #FFFFFF;
+  border-top: 3px solid var(--accent);
+  border-radius: 0 0 16px 16px;
+  counter-increment: step;
+  font-size: 34px;
+  line-height: 1.6;
+}
+
+.body ul.steps > li::before {
+  content: counter(step, decimal-leading-zero);
+  position: static;
+  display: block;
+  width: auto;
+  height: auto;
+  margin-bottom: 10px;
+  background: none;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+}
+
+.body ul.steps li ul {
+  margin-top: 14px;
+}
+
+.body ul.steps li li {
+  font-size: 28px;
+  padding-left: 28px;
+}
+.body .link a {
+  font-weight: 700;
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 8px;
+}
+
+.closing {
+  justify-content: center;
+  padding-left: 200px;
+}
+
+.closing h1 {
+  margin: 0;
+  font-size: 112px;
+  font-weight: 900;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  position: relative;
+  z-index: 1;
+}
+
+.closing .bar {
+  width: 96px;
+  height: 6px;
+  margin: 0 0 48px;
+  position: relative;
+  z-index: 1;
+}
+
+.closing::after {
+  content: "";
+  position: absolute;
+  top: 160px;
+  right: -320px;
+  width: 760px;
+  height: 760px;
+  border-radius: 50%;
+  background: #F4E6E6;
+}
+
+.body a {
+  font-weight: 700;
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+.body ul.sched {
+  margin: 0;
+}
+
+.body ul.sched > li {
+  display: flex;
+  align-items: baseline;
+  gap: 48px;
+  padding: 0 0 13px;
+  margin: 0 0 13px;
+  border-bottom: 2px solid var(--rule);
+}
+
+.body ul.sched > li:last-child {
+  margin-bottom: 0;
+  border-bottom: none;
+}
+
+.body ul.sched > li::before {
+  display: none;
+}
+
+.body ul.sched .t {
+  flex: 0 0 320px;
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.body ul.sched .d {
+  font-size: 38px;
+  font-weight: 500;
+}
+.mid .body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-bottom: 60px;
+}
+.head h2 .e {
+  font-size: 0.78em;
+  margin-left: 14px;
+  vertical-align: 0.04em;
+}
+.cover .foot {
+  left: 200px;
+  justify-content: flex-start;
+  color: var(--accent);
+  font-weight: 700;
+  z-index: 1;
+}
+</style>
+</head>
+<body>
+
+<section class="page cover">
+  <div class="bar"></div>
+  <p class="kicker">課題を持ち寄りみんなで学ぼう！</p>
+  <h1>AIもくもく会 新潟</h1>
+  <footer class="foot"><span>エンディング</span></footer>
+</section>
+
+<section class="page mid" data-num="01">
+  <header class="head"><span class="num">01</span><h2>本日はおつかれさまでした！<span class="e">🙌</span></h2></header>
+  <div class="bar"></div>
+  <div class="body">
+    <ul>
+      <li>ただ集まって各々が作業し過程を共有するだけで、こんなにも学べる会になることに、価値を感じていただけたら幸いです！</li>
+    </ul>
+  </div>
+  <footer class="foot"><span>AIもくもく会 新潟</span><span class="pn"></span></footer>
+</section>
+
+<section class="page mid" data-num="02">
+  <header class="head"><span class="num">02</span><h2>この会が継続して価値を生むために<span class="e">🔥</span></h2></header>
+  <div class="bar"></div>
+  <div class="body">
+    <ul>
+      <li>毎回<strong>火種となる3〜4人が参加している状態</strong>であることが必要です</li>
+      <li>コアメンバーとして<strong>極力毎月参加してくれる人</strong>を募っています🙏
+        <ul>
+          <li>やることは、毎月いつも通り参加するだけ！</li>
+        </ul>
+      </li>
+      <li>欲を言えば、知り合いも誘ってもらったり、会場提供してくれそうな人を募ったり、チラシ置かせてくれる所を見繕ってもらったり...</li>
+    </ul>
+  </div>
+  <footer class="foot"><span>AIもくもく会 新潟</span><span class="pn"></span></footer>
+</section>
+
+<section class="page mid" data-num="03">
+  <header class="head"><span class="num">03</span><h2>文化にまで落とし込むのが理想<span class="e">🎯</span></h2></header>
+  <div class="bar"></div>
+  <div class="body">
+    <ul>
+      <li>この形式の勉強会を、会場提供の担当者で持ち回り開催できる<strong>文化にまで落とし込みたい</strong>
+        <ul>
+          <li>つまり主催という概念を消したい</li>
+          <li>参加者は聞くだけの勉強会よりも身になる、会場提供者はアンテナ高い人と繋がれ勉強会開催アピールにつながる、運営側はコストかけずに運用できる、の三方よし</li>
+        </ul>
+      </li>
+      <li>新潟市だけでなく、長岡、上越あたりでも定期的にできると良い</li>
+    </ul>
+  </div>
+  <footer class="foot"><span>AIもくもく会 新潟</span><span class="pn"></span></footer>
+</section>
+
+<section class="page mid" data-num="04">
+  <header class="head"><span class="num">04</span><h2>また来月お会いしましょう！<span class="e">👋</span></h2></header>
+  <div class="bar"></div>
+  <div class="body">
+    <ul>
+      <li>毎月前半の日曜午後に開催予定です</li>
+      <li>Peatix グループおよび公式サイトをチェックしてください！
+        <ul>
+          <li><a href="https://aimokumoku.peatix.com/">https://aimokumoku.peatix.com/</a></li>
+          <li><a href="https://aimokumoku-niigata.pages.dev/">https://aimokumoku-niigata.pages.dev/</a></li>
+        </ul>
+      </li>
+      <li>懇親会はこの後開催予定です！お時間のある方はぜひ！</li>
+    </ul>
+  </div>
+  <footer class="foot"><span>AIもくもく会 新潟</span><span class="pn"></span></footer>
+</section>
+
+</body>
+</html>

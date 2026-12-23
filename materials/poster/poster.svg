@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+<defs><linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E1A18" stop-opacity="0.25"/><stop offset="0.35" stop-color="#1E1A18" stop-opacity="0.1"/><stop offset="1" stop-color="#1E1A18" stop-opacity="0.82"/></linearGradient></defs>
+<rect x="-3" y="-3" width="216" height="303" fill="#FAF7F2"/>
+<image href="assets/IMG_7699-edit.jpg" x="-3" y="-3" width="216" height="161" preserveAspectRatio="xMidYMax slice"/>
+<rect x="-3" y="-3" width="216" height="161" fill="url(#shade)"/>
+<g transform="translate(105 158) scale(1.02857) translate(-105 -158)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path transform="translate(111 14) scale(1.5)" d="M0 -3.9 C0.4 -1.3 1.3 -0.5 3.8 0 C1.2 0.5 0.5 1.3 0.1 3.9 C-0.4 1.2 -1.2 0.5 -3.8 0 C-1.2 -0.5 -0.4 -1.3 0 -3.9Z" fill="#FFFFFF" stroke="#C64F7B" stroke-width="0.45"/>
+<path transform="translate(102.5 23.5) rotate(6) scale(0.9)" d="M0 -3.9 C0.4 -1.3 1.3 -0.5 3.8 0 C1.2 0.5 0.5 1.3 0.1 3.9 C-0.4 1.2 -1.2 0.5 -3.8 0 C-1.2 -0.5 -0.4 -1.3 0 -3.9Z" fill="#FFFFFF" stroke="#C64F7B" stroke-width="0.75"/>
+<g transform="rotate(-5 108 66)">
+<path d="M96.4 66.6 C95.8 59.6 101.8 55.3 108.6 55.6 C115.7 55.9 120.8 60.4 120.2 66.9 C119.8 70.9 117.2 73.9 113.7 75.3 L119.3 81.8 L109.4 76.8 C102.3 77.2 97 73.1 96.4 66.6Z" fill="#FFFFFF"/>
+<path d="M97.3 67.4 C96.6 60.6 102.4 56.4 109.2 56.6 C116.2 56.9 121.4 61.2 120.9 67.6 C120.6 71.6 118 74.6 114.6 76 L120.3 82.6 L110.2 77.6 C103.2 78 98 74 97.3 67.4Z" stroke="#C64F7B" stroke-width="0.7"/>
+<text x="108.5" y="71.3" font-family="Noto Sans JP" font-weight="900" font-size="13" fill="#C64F7B" stroke="none" text-anchor="middle">？</text>
+</g>
+<g stroke="#C64F7B" stroke-width="2.5"><path d="M196.3 61.9 L201.6 60"/><path d="M193.5 57.5 L197.4 53.6"/><path d="M189.1 54.7 L190.9 49.4"/></g>
+<g stroke="#FFFFFF" stroke-width="1.3"><path d="M196.3 61.9 L201.6 60"/><path d="M193.5 57.5 L197.4 53.6"/><path d="M189.1 54.7 L190.9 49.4"/></g>
+</g>
+<circle cx="177" cy="170" r="19" fill="#C64F7B"/>
+<text x="15.25" y="108.87" font-family="Noto Sans JP" font-weight="900" fill="#FFFFFF" font-size="30" dx="0 0">突撃<tspan font-size="35.13" dx="-8.783" dy="2.562">！</tspan></text>
+<text x="11.726" y="140.64" font-family="Noto Sans JP" font-weight="900" fill="#FFFFFF" font-size="25.9" dx="0 -3.523 -3.005">となり<tspan font-size="20.72" dx="-3.029">の</tspan><tspan font-size="30.94" dx="-0.29 0" dy="2.59">AI</tspan><tspan dx="0.003 0" dy="-2.59">活用</tspan><tspan font-size="30.329" dx="-7.582" dy="2.212">！</tspan></text>
+<text x="177" y="168.3" font-family="Noto Sans JP" font-weight="900" font-size="8.5" fill="#FFFFFF" text-anchor="middle">参加</text>
+<text x="177" y="178.5" font-family="Noto Sans JP" font-weight="900" font-size="8.5" fill="#FFFFFF" text-anchor="middle">無料</text>
+<text x="16" y="179.65" font-family="Noto Sans JP" font-weight="700" font-size="6.4" fill="#2B2B2B">講師のいない、ワークショップ形式の勉強会。</text>
+<text x="16" y="189.9" font-family="Noto Sans JP" font-weight="700" font-size="6.4" fill="#2B2B2B">自分の困りごとを持ってきて、AIで試そう。</text>
+<text x="16" y="200.15" font-family="Noto Sans JP" font-weight="700" font-size="6.4" fill="#2B2B2B">となりの人の試し方からも学べるよ。</text>
+<text x="25" y="218.05" font-family="Noto Sans JP" font-weight="400" font-size="5.4" fill="#2B2B2B">エンジニアとそうでない人が半々くらいの、なごやかな会です</text>
+<text x="25" y="228.75" font-family="Noto Sans JP" font-weight="400" font-size="5.4" fill="#2B2B2B">資料づくりやプログラミングなど、取り組むことは人それぞれです</text>
+<text x="25" y="239.45" font-family="Noto Sans JP" font-weight="400" font-size="5.4" fill="#2B2B2B">パソコンだけ持ってきてね</text>
+<text x="16" y="270.5" font-family="Noto Sans JP" font-weight="900" font-size="9" fill="#2B2B2B" letter-spacing="0.2">AIもくもく会 新潟</text>
+<text x="16" y="281.2" font-family="Noto Sans JP" font-weight="400" font-size="4.6" fill="#6B6B6B">毎月 第1か第2日曜の午後・新潟駅の近く</text>
+<text x="162" y="275.7" font-family="Noto Sans JP" font-weight="400" font-size="4" fill="#6B6B6B" text-anchor="end">くわしくは</text>
+<text x="162" y="281.6" font-family="Noto Sans JP" font-weight="700" font-size="3.7" fill="#2B2B2B" text-anchor="end">aimokumoku-niigata.pages.dev</text>
+<rect x="16" y="215.6" width="5" height="0.7" fill="#C64F7B"/>
+<rect x="16" y="226.3" width="5" height="0.7" fill="#C64F7B"/>
+<rect x="16" y="237" width="5" height="0.7" fill="#C64F7B"/>
+<rect x="16" y="247.75" width="178" height="0.35" fill="#E5DED3"/>
+<path transform="translate(167 256) scale(0.93103)" fill="#2B2B2B" d="M0 0h7v1h-7zM12 0h2v1h-2zM18 0h3v1h-3zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM10 1h6v1h-6zM17 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h5v1h-5zM14 2h1v1h-1zM16 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM15 3h3v1h-3zM19 3h1v1h-1zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h1v1h-1zM13 4h1v1h-1zM16 4h1v1h-1zM18 4h3v1h-3zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h2v1h-2zM11 5h6v1h-6zM18 5h1v1h-1zM20 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM8 7h1v1h-1zM11 7h3v1h-3zM15 7h2v1h-2zM0 8h1v1h-1zM2 8h5v1h-5zM14 8h2v1h-2zM17 8h1v1h-1zM19 8h1v1h-1zM22 8h5v1h-5zM4 9h1v1h-1zM7 9h5v1h-5zM16 9h1v1h-1zM19 9h6v1h-6zM28 9h1v1h-1zM0 10h1v1h-1zM2 10h6v1h-6zM9 10h1v1h-1zM11 10h2v1h-2zM15 10h1v1h-1zM21 10h3v1h-3zM1 11h2v1h-2zM5 11h1v1h-1zM8 11h1v1h-1zM10 11h2v1h-2zM14 11h3v1h-3zM18 11h3v1h-3zM22 11h2v1h-2zM25 11h1v1h-1zM27 11h1v1h-1zM0 12h4v1h-4zM6 12h1v1h-1zM9 12h2v1h-2zM15 12h1v1h-1zM17 12h1v1h-1zM19 12h1v1h-1zM25 12h2v1h-2zM1 13h1v1h-1zM3 13h1v1h-1zM8 13h2v1h-2zM11 13h1v1h-1zM13 13h2v1h-2zM16 13h1v1h-1zM18 13h3v1h-3zM22 13h3v1h-3zM28 13h1v1h-1zM0 14h7v1h-7zM9 14h1v1h-1zM11 14h5v1h-5zM18 14h1v1h-1zM20 14h1v1h-1zM23 14h4v1h-4zM2 15h1v1h-1zM8 15h1v1h-1zM10 15h1v1h-1zM13 15h1v1h-1zM16 15h1v1h-1zM20 15h1v1h-1zM23 15h1v1h-1zM27 15h1v1h-1zM4 16h4v1h-4zM10 16h2v1h-2zM14 16h1v1h-1zM17 16h3v1h-3zM25 16h2v1h-2zM0 17h1v1h-1zM2 17h1v1h-1zM4 17h2v1h-2zM8 17h1v1h-1zM10 17h1v1h-1zM17 17h3v1h-3zM21 17h4v1h-4zM26 17h1v1h-1zM28 17h1v1h-1zM0 18h1v1h-1zM4 18h3v1h-3zM9 18h4v1h-4zM15 18h3v1h-3zM20 18h1v1h-1zM22 18h3v1h-3zM26 18h1v1h-1zM0 19h1v1h-1zM2 19h4v1h-4zM8 19h1v1h-1zM10 19h1v1h-1zM12 19h1v1h-1zM14 19h1v1h-1zM18 19h1v1h-1zM20 19h1v1h-1zM27 19h1v1h-1zM0 20h1v1h-1zM3 20h2v1h-2zM6 20h1v1h-1zM8 20h1v1h-1zM11 20h2v1h-2zM15 20h3v1h-3zM20 20h5v1h-5zM26 20h3v1h-3zM8 21h2v1h-2zM12 21h3v1h-3zM16 21h1v1h-1zM19 21h2v1h-2zM24 21h5v1h-5zM0 22h7v1h-7zM10 22h1v1h-1zM13 22h4v1h-4zM18 22h3v1h-3zM22 22h1v1h-1zM24 22h3v1h-3zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h2v1h-2zM13 23h1v1h-1zM15 23h2v1h-2zM18 23h3v1h-3zM24 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM8 24h3v1h-3zM12 24h1v1h-1zM14 24h2v1h-2zM17 24h1v1h-1zM20 24h5v1h-5zM26 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM8 25h4v1h-4zM16 25h1v1h-1zM18 25h3v1h-3zM25 25h4v1h-4zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h1v1h-1zM10 26h1v1h-1zM13 26h4v1h-4zM18 26h1v1h-1zM20 26h8v1h-8zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h2v1h-2zM12 27h1v1h-1zM14 27h1v1h-1zM16 27h1v1h-1zM20 27h1v1h-1zM22 27h4v1h-4zM27 27h1v1h-1zM0 28h7v1h-7zM8 28h1v1h-1zM10 28h1v1h-1zM12 28h4v1h-4zM17 28h1v1h-1zM19 28h1v1h-1zM22 28h1v1h-1zM24 28h1v1h-1zM26 28h1v1h-1z"/>
+</svg>
