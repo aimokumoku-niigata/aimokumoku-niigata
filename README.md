@@ -1,2 +1,2 @@
-# official-site
+# aimokumoku-niigata
 official site
